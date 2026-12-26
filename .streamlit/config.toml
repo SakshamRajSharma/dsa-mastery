@@ -1,0 +1,20 @@
+# Dark-first defaults. Keep in sync with DARK in dsa_mastery/ui/theme.py.
+[theme]
+base = "dark"
+primaryColor = "#579BFF"
+backgroundColor = "#0B0D12"
+secondaryBackgroundColor = "#141821"
+textColor = "#F5F7FA"
+borderColor = "#293140"
+baseRadius = "12px"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#141821"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

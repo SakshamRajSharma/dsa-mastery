@@ -1,0 +1,7 @@
+# Application
+streamlit==1.69.0
+# Data handling and charts (used from later algorithm and analytics milestones)
+pandas>=2.2,<4
+plotly>=6.0,<7
+# Testing
+pytest>=8.3,<10
